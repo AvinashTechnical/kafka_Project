@@ -1,0 +1,23 @@
+1- version 3.5.0  ( need to run zooker on command prompt)
+
+bin\windows\zookeeper-server-start.bat config\zookeeper.properties
+
+
+2- need to run kafka server
+
+bin\windows\kafka-server-start.bat config\server.properties
+
+
+3- need to create topic
+
+bin\windows\kafka-topics.bat --create --topic user-topic --bootstrap-server localhost:9092
+
+
+4- need to create producer 
+
+bin\windows\kafka-console-producer.bat --topic user-topic --bootstrap-server localhost:9092
+
+5- need to consume the data
+
+bin\windows\kafka-console-consumer.bat --topic user-topic --from-beginning --bootstrap-server localhost:9092
+
